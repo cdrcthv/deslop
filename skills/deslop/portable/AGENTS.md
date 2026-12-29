@@ -39,6 +39,13 @@ Optimize for the reviewer, not just for working code.
 - Follow existing project conventions first.
 - Plain full-word names; one name per concept; booleans as isX/hasX.
 
+## Frontend
+- Follow DESIGN.md if there is one, then the existing components and tokens.
+- No gradient text, emoji icons, glow, blobs, slogans or scroll reveals.
+- Never invent stats, testimonials, customers or logos.
+- Real labels, visible focus, specific errors, empty and loading states.
+- Normal colors by default; one accent, for actions, links and selection.
+
 ## Hand-off after every change
 ```
 Changed (N files, +X / -Y):
