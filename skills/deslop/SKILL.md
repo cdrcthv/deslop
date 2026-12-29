@@ -1,6 +1,6 @@
 ---
 name: deslop
-description: Write code a human can review in seconds — small diffs, reuse before writing, short comments, clear file and folder structure. Use this skill for ANY coding task (frontend, backend, infra, scripts) — writing features, fixing bugs, refactoring, adding endpoints or components — even if the user doesn't mention reviewability. Especially use it when the user complains about huge diffs, duplicated helpers, long AI comments, messy folders, or says they "can't review what the AI wrote".
+description: Write code a human can review in seconds — small diffs, reuse before writing, short comments, clear file and folder structure, and UI that doesn't look AI-made. Use this skill for ANY coding task (frontend, backend, infra, scripts) — writing features, fixing bugs, refactoring, adding endpoints or components — even if the user doesn't mention reviewability. Especially use it when the user complains about huge diffs, duplicated helpers, long AI comments, messy folders, says a site looks "AI made" or generic, or says they "can't review what the AI wrote".
 ---
 
 # Deslop
@@ -195,6 +195,16 @@ Rules for the hand-off:
 - Say how to verify it.
 - No long prose recap of the code itself.
 
+## Frontend: no AI look
+
+When a change adds or restyles UI (page, component, CSS), read
+`references/frontend/build.md` first. In short:
+
+- Follow the project's `DESIGN.md` and existing components.
+- No gradient text, emoji icons, slogans, fake stats or fake testimonials.
+- Real labels, visible focus, specific errors, empty and loading states.
+- Normal colors by default. Clean doesn't mean loud.
+
 ---
 
 ## Before you finish: self-check
@@ -209,6 +219,7 @@ Run through this before presenting any change. Fix what fails.
 - [ ] Does every new file have a clear single purpose and a telling name?
 - [ ] Any file >300 lines, function >40 lines, folder >15 files? → split.
 - [ ] Any new dependency, abstraction, or config nobody asked for? → remove.
+- [ ] Touched UI? → check it against `references/frontend/slop-list.md`.
 - [ ] Is the hand-off summary there and short?
 
 For reviewing an existing PR/MR (yours or someone else's) with these rules,
@@ -219,9 +230,11 @@ use `references/review-checklist.md`.
 To bring an existing codebase in line with these rules, use the commands in
 `commands/` (see `COMMANDS.md` for when to run each):
 `/deslop-audit`, `/deslop-next`, `/deslop-review`, `/deslop-dupes`, `/deslop-comments`,
-`/deslop-split`, `/deslop-structure`, `/deslop-deadcode`, `/deslop-simplify`, `/deslop-update`.
+`/deslop-split`, `/deslop-structure`, `/deslop-deadcode`, `/deslop-simplify`,
+`/deslop-frontend`, `/deslop-frontend-init`, `/deslop-update`.
 
 If the user asks for one of these cleanups in plain words ("remove useless
-comments", "find duplicate functions", "audit my repo") read the matching
+comments", "find duplicate functions", "audit my repo",
+"make this page look less AI") read the matching
 command file and follow it. `node scripts/size_report.mjs [path]` (run from this skill's
 folder) lists oversized files and crowded folders (any OS, needs Node).

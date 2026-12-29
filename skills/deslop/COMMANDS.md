@@ -1,6 +1,6 @@
 # Commands — when to run what
 
-All commands except `/deslop-review` and `/deslop-audit` work in two phases:
+All commands except `/deslop-review`, `/deslop-audit` and `/deslop-frontend-init` work in two phases:
 **list first (no edits) → you pick → fix one small step → stop.**
 Every fix step: clean git tree, own branch, tests before/after,
 < ~300 lines, one commit. You stay in control at every step.
@@ -17,6 +17,8 @@ Every fix step: clean git tree, own branch, tests before/after,
 | `/deslop-structure [folder]` | Type folders → feature folders | When a folder passes ~15 files |
 | `/deslop-simplify [path]` | Removes needless abstraction | Quarterly, or when code "feels heavy" |
 | `/deslop-update` | Checks for a newer deslop and updates it | When `/deslop-audit`, `-next` or `-review` says one exists |
+| `/deslop-frontend [paths]` | Lists what looks AI-made in the UI, fixes what you accept | On an AI-made frontend; after a UI-heavy session |
+| `/deslop-frontend-init` | Five design questions → `DESIGN.md` | Once per project, before building UI |
 
 ## Recommended routines
 
