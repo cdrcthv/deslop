@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-29
+
 ### Added
 - `npx github:cdrcthv/deslop update` reinstalls deslop wherever it is already installed (every tool, user and project folders) and shows the version change
 - `skills/deslop/VERSION`: the installed version travels with the skill, whatever the install route. Checked against `package.json` by `npm run validate` and the release workflow
