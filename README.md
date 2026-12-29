@@ -15,6 +15,7 @@ This skill teaches your AI to work the way a good colleague would:
 - **Touch only what's needed**: no drive-by rewrites or reformatting
 - **Short comments, or none**: one line about *why*, never *what*
 - **Clear structure**: folders by feature, short files, obvious names
+- **No AI look**: UI without gradient text, emoji icons, slogans or fake stats, in a look you choose
 - **10-second summary**: every change ends with what changed, where to look, and how to test
 
 ```diff
@@ -134,6 +135,8 @@ own git branch, tests before and after, one commit, then stop.
 | `/deslop-structure` | Reorganizes folders by feature | Folder over ~15 files |
 | `/deslop-simplify` | Removes needless abstractions | Quarterly |
 | `/deslop-update` | Checks for a newer deslop and updates it | When told one exists |
+| `/deslop-frontend` | Lists what looks AI-made in your UI, fixes what you accept | On an AI-made frontend |
+| `/deslop-frontend-init` | Asks five design questions, saves `DESIGN.md` | Before building UI |
 
 All commands accept a path: `/deslop-dupes src/features/cart`.
 No slash commands in your tool? Just ask: *"find duplicate functions in src/"*.
@@ -147,8 +150,8 @@ skills/deslop/
 ├── SKILL.md            the rules
 ├── COMMANDS.md         when to run which command
 ├── commands/           the /deslop-* commands
-├── references/         comment examples, folder layouts per stack, review checklist
-├── scripts/            size_report.mjs: finds long files and crowded folders (any OS)
+├── references/         comment examples, folder layouts per stack, review checklist, frontend rules
+├── scripts/            size_report.mjs: finds long files and crowded folders; frontend_scan.mjs: finds AI-looking UI (any OS)
 └── portable/AGENTS.md  rules for tools without skill support
 ```
 
